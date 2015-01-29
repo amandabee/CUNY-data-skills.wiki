@@ -63,17 +63,17 @@ Week 14 | May 13 Sihem
 Week 15 | May 20 Deron    
 
 Tumblr Handles:
-*Rachel: http://rio-gringa.tumblr.com/; riogringaconsult@gmail.com
-*Deron Dalton: advocacyjourno.tumblr.com; derond.dalton@gmail.com
-*Emily: emilyalicepoetry.tumblr.com  |  emily.goldblum@journalism.cuny.edu
-*Pedro Burgos: burgospost.tumblr.com - pedroburgos@gmail.com
-*Adriele: http://adrieleparker.tumblr.com/ - alp344@nyu.edu
-*Sean: seanfrancisdevlin.tumblr.com; sean.devlin@journalism.cuny.edu
-*Aaron: http://aaronsimon.tumblr.com - aaron.simon85@gmail.com
-*Sihem : sihemfekih.tumblr.com  sihem.fekih@gmail.com
-*Julia: juliajrh.tumblr.com JuliaJRH@gmail.com
-*Luis M - luismechegaray.tumblr.com  lmechegaray@yahoo.com
-*Erica: silentsoto.tumblr.com - ericaproduction@gmail.com
+*Rachel: http://rio-gringa.tumblr.com/; riogringaconsult@gmail.com    
+*Deron Dalton: advocacyjourno.tumblr.com; derond.dalton@gmail.com    
+*Emily: emilyalicepoetry.tumblr.com  |  emily.goldblum@journalism.cuny.edu     
+*Pedro Burgos: burgospost.tumblr.com - pedroburgos@gmail.com     
+*Adriele: http://adrieleparker.tumblr.com/ - alp344@nyu.edu     
+*Sean: seanfrancisdevlin.tumblr.com; sean.devlin@journalism.cuny.edu     
+*Aaron: http://aaronsimon.tumblr.com - aaron.simon85@gmail.com     
+*Sihem : sihemfekih.tumblr.com  sihem.fekih@gmail.com     
+*Julia: juliajrh.tumblr.com JuliaJRH@gmail.com     
+*Luis M - luismechegaray.tumblr.com  lmechegaray@yahoo.com     
+*Erica: silentsoto.tumblr.com - ericaproduction@gmail.com     
 
 *http://tmblr.co/ZpUrewwO0LOy
 *http://kpq.github.io/chartsnthings/
