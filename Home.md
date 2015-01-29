@@ -1,15 +1,11 @@
 
 #Week 1, Jan 28
 
-Link to Class Syllabus: http://amandabee.github.io/CUNY-data-skills/
+Link to Class Syllabus: http://amandabee.github.io/CUNY-data-skills/   
 **Attendence is Mandatory**   
-
 **Tardiness is not acceptable**   
-
 **Absences must be excused**    
-
 **Office Hours are for Class and Topic related specifics.**     
-
 **Yahaira Castro in Student Services is an excellent resource for non-coursework related issues. **   
 
 
