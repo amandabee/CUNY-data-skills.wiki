@@ -2,11 +2,16 @@
 #Week 1, Jan 28
 
 Link to Class Syllabus: http://amandabee.github.io/CUNY-data-skills/
-1**Attendence is Mandatory**
-2**Tardiness is not acceptable**
-3**Absences must be excused**
-4**Office Hours are for Class and Topic related specifics.** 
-5 **Yahaira Castro in Student Services is an excellent resource for non-coursework related issues. **
+**Attendence is Mandatory**   
+
+**Tardiness is not acceptable**   
+
+**Absences must be excused**    
+
+**Office Hours are for Class and Topic related specifics.**     
+
+**Yahaira Castro in Student Services is an excellent resource for non-coursework related issues. **   
+
 
 The class will be using Pirate Pad for course discussions, and collaboration. Todays notes on Pirate Pad, including classmates tumblr accounts will be listed at the bottom of these notes. 
 
