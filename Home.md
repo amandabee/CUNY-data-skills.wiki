@@ -43,8 +43,8 @@ Be sure to have Firefox on your Computer as well as CartoDM (a paid subscription
 
 Pirate Pad notes follow-
 http://piratepad.net/dataskills
-Students signed up for note taking on the following days:
-Week 1 | Jan 28 Cristina   
+Students signed up for note taking on the following days:    
+Week 1 | Jan 28 Cristina    
 Week 2 | Feb 04 Adriele   
 Week 3 | Feb 11 Julia   
 Feb 18: Monday Schedule   
