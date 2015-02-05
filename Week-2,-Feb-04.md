@@ -1,4 +1,4 @@
-# Week 2: Feb 2, 2015
+# # Week 2: Feb 2, 2015
 
 **Review of Polling Twitter article**
 • Twitter is not an accurate representation of the general population
