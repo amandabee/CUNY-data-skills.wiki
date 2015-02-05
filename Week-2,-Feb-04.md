@@ -1,7 +1,7 @@
 # # Week 2: Feb 2, 2015
 
-**Review of Polling Twitter article**
-• Twitter is not an accurate representation of the general population
+**Review of Polling Twitter article**  
+• Twitter is not an accurate representation of the general population  
 
 **API (Application Program Interface) - helps your query a database **
 • [Audience Snapshot](http://abcas3.auditedmedia.com/audience-fax/default.aspx)
