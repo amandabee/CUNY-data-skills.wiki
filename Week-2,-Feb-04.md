@@ -1,3 +1,5 @@
+NOTE: Still editing this, sorry for the formatting. 
+
 # # Week 2: Feb 2, 2015
 
 **Review of Polling Twitter article**  
