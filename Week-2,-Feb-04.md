@@ -3,16 +3,16 @@
 **Review of Polling Twitter article**  
 • Twitter is not an accurate representation of the general population  
 
-**API (Application Program Interface) - helps your query a database **
-• [Audience Snapshot](http://abcas3.auditedmedia.com/audience-fax/default.aspx)
-• [Document Cloud](https://www.documentcloud.org/help/api)
-- “DocumentCloud's API allows users to search, upload, edit, and organize [primary source] documents”
-- Allows you to publicly view any document that has been uploaded
-- Newsrooms use this API to display primary source documents in their reporting
--- e.g. [Innocence Project](http://apps.washingtonpost.com/g/page/national/appendices-to-complaint-against-john-jackson/1232/#document/p253/a169747)
-• Jue Yang is a technology fellow here at #CUNYJ. If you want to dig deeper into programming, contact her [here] (https://github.com/jueyang/call-me-maybe)
-**Cairo Reading**
-• Thinking about how best to convey info vs. focusing on how it looks
+**API (Application Program Interface) - helps your query a database **  
+• [Audience Snapshot](http://abcas3.auditedmedia.com/audience-fax/default.aspx)  
+• [Document Cloud](https://www.documentcloud.org/help/api)  
+- “DocumentCloud's API allows users to search, upload, edit, and organize [primary source] documents”  
+- Allows you to publicly view any document that has been uploaded  
+- Newsrooms use this API to display primary source documents in their reporting  
+-- e.g. [Innocence Project](http://apps.washingtonpost.com/g/page/national/appendices-to-complaint-against-john-jackson/1232/#document/p253/a169747)  
+• Jue Yang is a technology fellow here at #CUNYJ. If you want to dig deeper into programming, contact her [here] (https://github.com/jueyang/call-me-maybe)  
+**Cairo Reading**  
+• Thinking about how best to convey info vs. focusing on how it looks  
 • Idea of “not making the reader work” 
 - aim to simplify (e.g. try making a chart without a key)
 • “The Bubble Plague”
