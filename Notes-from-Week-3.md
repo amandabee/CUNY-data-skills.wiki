@@ -17,3 +17,8 @@ A resource to go to when needing help.
 Past projects: http://open.undp.org/#2014
 Can help us with technically cleaning data, storytelling, some analyses, finding more datasets, and lots more. Doesn't matter what kind of question, she's happy to talk or meet. 
 To reach her: https://github.com/jueyang/call-me-maybe
+
+**Turning to look at our pitches on Gist**:
+https://gist.github.com/amandabee/1f97f9639a1b7128559f
+http://daringfireball.net/projects/markdown/dingus
+Taking 5 minutes to add formatting to our pitches using Markdown. 
