@@ -22,3 +22,9 @@ To reach her: https://github.com/jueyang/call-me-maybe
 https://gist.github.com/amandabee/1f97f9639a1b7128559f
 http://daringfireball.net/projects/markdown/dingus
 Taking 5 minutes to add formatting to our pitches using Markdown. 
+Take 5-10 minutes to read another group's pitch, then give feedback, particularly about potential points of comparison and what datasets they could throw out.
+Look at each other's pitches and see what could be useful for you and give feedback to each other.
+
+**Learning Open Refine**:
+Downloaded the Louisiana Elected Officials Excel file: http://www.sos.la.gov/ElectionsAndVoting/FindPublicOfficials/Pages/default.aspx
+Those who hadn't earlier downloaded Google Open Refine.
