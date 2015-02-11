@@ -1,0 +1,19 @@
+Notes from Data Skills on Feb. 11, 2015
+
+**Homework - what we learned**:
+If you spend 15 or 20 minutes on the assignment and you're not getting anywhere, send a note asking about the instructions. 
+Segue into how to ask good questions. [Guidance on writing good questions to get help](http://amandabee.github.io/CUNY-data-skills/advice/goodquestions.html)
+Go through all the steps you've taken. Get out of the habit of using shorthand, try to use full sentences. 
+If I follow your steps, I should be able to reproduce your problem. 
+The assignments will re-enforce what we did in class, not be something completely new.
+
+**Reflecting on the 311 assignment**:
+Are there points of comparison that you need? (To understand the data better)
+For how many noise complaints per kind of dwelling, it would be useful to get the number of each kind of dwelling from the Department of Buildings. 
+Michael Heimbinde, the AirCasting guy also has an app that measures volume of an area and files it with the latitude-longitude coordinates. 
+
+**Introduction by Jue Yang, technologist in residence**:
+A resource to go to when needing help. 
+Past projects: http://open.undp.org/#2014
+Can help us with technically cleaning data, storytelling, some analyses, finding more datasets, and lots more. Doesn't matter what kind of question, she's happy to talk or meet. 
+To reach her: https://github.com/jueyang/call-me-maybe
