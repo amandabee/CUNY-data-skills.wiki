@@ -4,7 +4,7 @@
 [Week 1 | Jan 28    Cristina](Week-1,-Jan-28)  
 [Week 2 | Feb 04    Adriele](Week-2,-Feb-04)  
 Week 3 | Feb 11    Julia  
-Week 4 | Feb 18
+Week 4 | Feb 18    Deron   
 Week 5 | Feb 25    Rachel  
 Week 6 | Mar 04    Sean  
 Week 7 | Mar 11    Erica  
