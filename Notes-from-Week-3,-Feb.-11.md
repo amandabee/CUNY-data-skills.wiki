@@ -28,3 +28,23 @@ Look at each other's pitches and see what could be useful for you and give feedb
 **Learning Open Refine**:
 Downloaded the Louisiana Elected Officials Excel file: http://www.sos.la.gov/ElectionsAndVoting/FindPublicOfficials/Pages/default.aspx
 Those who hadn't earlier downloaded Google Open Refine.
+Opening the Louisiana Elected Officials file in Open refine
+http://amandabee.github.io/CUNY-data-skills/hands-on/refine.html
+We went over:
+* Clustering
+* Transform: Trim leading and trailing whitespace
+* Reading the Undo/Redo tab with each action you took to the dataset, in a way that you can read it (JSON)
+* Splitting columns (like zip codes into first five digits and plus four into a separate column)
+* Custom numeric facet
+
+Using Open Refine is particularly useful in campaign finance reporting.
+More on faceting:
+https://github.com/OpenRefine/OpenRefine/wiki/Faceting
+
+If you want to export the dataset from Refine to Excel or something else, export it as a csv. 
+
+**Going over assignment for next week:**
+http://amandabee.github.io/CUNY-data-skills/assignments/week03.html
+Pick a council member, look at their contributions
+Clean it up and say what you found in there
+Post your findings to the Tumblr. What did you cluster?
