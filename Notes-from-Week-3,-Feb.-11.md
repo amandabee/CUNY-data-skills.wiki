@@ -62,12 +62,13 @@ Take the HTML and paste in into an added file to your Gist called index.html
 Switch out the https://gist.github.com/ in the URL with bl.ocks.org/
 You should be able to view it as a page now, with all the pretty formatting.
 
-**Why Markdown:** 
+**Why Markdown** 
 
 * So you know it'll look the same for everyone, regardless of browser/device
 * So you stay focused on your content, not on the design
+* Potentially less frustrating than FTP-ing
 
-**Feedback from Jue:**
+**Feedback from Jue on our pitches**
 
 * Think about the final format of your report. 
 * Think about what kind of product, what kinds of charts or maps, and what kind of raw data will you need to build those.
