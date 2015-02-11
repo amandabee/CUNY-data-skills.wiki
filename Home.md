@@ -1,8 +1,8 @@
 
 ## Note Taking Schedule
 
-[Week 1 | Jan 28    Cristina](../Week-1,-Jan-28)  
-[Week 2 | Feb 04    Adriele](../Week-2,-Feb-04)  
+[Week 1 | Jan 28    Cristina](Week-1,-Jan-28)  
+[Week 2 | Feb 04    Adriele](Week-2,-Feb-04)  
 Week 3 | Feb 11    Julia  
 Feb 18: Monday Schedule  
 Week 4 | Feb 25    Rachel  
