@@ -48,3 +48,21 @@ http://amandabee.github.io/CUNY-data-skills/assignments/week03.html
 Pick a council member, look at their contributions
 Clean it up and say what you found in there
 Post your findings to the Tumblr. What did you cluster?
+
+**Getting gists ready to publish**
+Using [Mou](http://25.io/mou/) or Dingus to take something from markdown to HTML
+Take the HTML and paste in into an added file to your Gist called index.html
+Switch out the https://gist.github.com/ in the URL with bl.ocks.org/
+You should be able to view it as a page now, with all the pretty formatting.
+
+Why markdown: 
+* So you know it'll look the same for everyone, regardless of browser/device
+* So you stay focused on your content, not on the design
+
+**Feedback from Jue**
+* Think about the final format of your report. 
+* Think about what kind of product, what kinds of charts or maps, and what kind of raw data will you need to build those.
+* If you see a chart in a PDF (or a Pew report), try to get to the original raw data that went into the report so that you can work with it directly.
+* WNYC has a project called [SchoolBook](http://www.wnyc.org/section/schoolbook/) that will be helpful in doing school profiles.
+* Footnotes on good visualizations (like maps) can lead you to the raw data
+* The American Communities Survey by the Census, and lots of other great data available from Census
