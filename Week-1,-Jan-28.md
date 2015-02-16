@@ -70,7 +70,8 @@ Tumblr Handles:
 *Sihem : sihemfekih.tumblr.com  sihem.fekih@gmail.com     
 *Julia: juliajrh.tumblr.com JuliaJRH@gmail.com     
 *Luis M - luismechegaray.tumblr.com  lmechegaray@yahoo.com     
-*Erica: silentsoto.tumblr.com - ericaproduction@gmail.com     
+*Erica: silentsoto.tumblr.com - ericaproduction@gmail.com   
+*Cristina cfurlong2006.tumblr.com cristina.furlong@journalism.cuny.edu  
 
 *http://tmblr.co/ZpUrewwO0LOy
 *http://kpq.github.io/chartsnthings/
