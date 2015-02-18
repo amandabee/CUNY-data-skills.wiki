@@ -112,6 +112,26 @@ Then, add, =b2/c2*100,000
 
 Sorry all, I'm lost from US State Shapefile and on. Therefore, with Cartodb mapping, there's no addition notes.
 
+Shapes
+ne_50m_admin_1_states.name
+
+If your table, {data_table} has a column named {column_b} and your geometry table, {shape_table} has a column named {column_a} and the content in {column_a} matches the content in {column_b} your update query will look like this: 
+
+UPDATE {data_table}
+SET the_geom = {shape_table}.the_geom
+FROM {shape_table}
+WHERE {shape_table}.{column_a} =  {data_table}.{column_b}
+
+http://placehold.it/
+
+http://placehold.it/300&text=placehold.it+rocks!
+
+http://placehold.it/300&text=map+of+nyc+schools
+
+![Title of Image](http://placehold.it/300&text=map+of+nyc+schools)
+
+
+
 
 
 
