@@ -11,7 +11,10 @@ Airbnb affects the city's housing supply and affordability. Explore the key vari
 * data scraped from airbnb, downloaded information from listings. 
 * Do some more reporting on airbnb on communities. 
 
-Web Scraping?!
+Data scraping: under “view page source” you can see some of the structured info
+Continuous data should have a color gradient
+vs. Categorical data - don’t belong on a gradient, but colored based on the category
+Redoing map
 Watch Drought Take Over the Entire State of California in One GIF
 http://www.motherjones.com/blue-marble/2014/07/watch-drought-take-over-entire-state-california
 * It's a little clunky. 
@@ -131,6 +134,23 @@ http://placehold.it/300&text=map+of+nyc+schools
 ![Title of Image](http://placehold.it/300&text=map+of+nyc+schools)
 
 http://imgur.com/
+
+For Homework:
+* Identify 1 data set that you’d like to map
+* What geometry you’ll need: e.g.: US States, school districts, etc.
+* points = addresses, shapes = states on a map, line = street (e.g. one way streets) <- lines are uncommon
+* post on Tumblr the data you want to map
+* Once you make the map, add the link (from “Get the Link”) to your Tumblr post
+* Storyboard Pitches
+* consider it a super rough draft
+* add a 2nd file to your initial gist called storyboard.md
+* throw out the .html file for now
+* give  a structure or general flow of your profile
+* if you need placeholder images: http://placehold.it/
+* Markdown for inserting an image:  ![Title of Image](http://placehold.it/300&text=map+of+nyc+schools)
+* Imgur to upload image into your storyboard
+* Work with partner to start digging into data
+* March 4 we will pitch data driven stories with different partners
 
 
 
