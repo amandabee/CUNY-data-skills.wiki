@@ -42,4 +42,4 @@ Community Profile Data
 COMMUNITY PROFILE: We’re going to start playing with charting tools next week so keep working on getting data (not PDF images of data…) that you’ll use in your profile, and bring at least two tables that are already in spreadsheets to class.
 Maps
 
-MAP: Clean up your map. Add tidy hover windows, give it a title and subtitle with some context and embed it in an HTML Gist. Add the URL to the class assignments page.
+MAP: Clean up your map. Add tidy hover windows, give it a title and subtitle with some context and embed it in an HTML Gist. Add the URL to the class assignments page. Also, add a source.
