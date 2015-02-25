@@ -30,6 +30,9 @@ We took a look at [Pedro's map](http://pedroburgos.cartodb.com/viz/a87f0608-bc40
 
 Make sure you add hover windows, under info windows. You can change the title windows right above the titles. You can also edit this in the HTML under the h4 tags. If you have points, such as addresses, you may want it to look like {city}{state}{zip} IF you want city names, you may need to add a layer of a second map on top.
 
+If you filter your data and go to SQL, you can start to understand the code:
+SELECT * FROM bls_fatalities_2011 WHERE (workplace_fatalities_2011 >= 370 AND workplace_fatalities_2011 <= 433) You can edit this query.
+
 ## Next Week
 Our next big assignment is that we're going to work on a pitch for a data-driven story. Here's the [full homework assignment](http://amandabee.github.io/CUNY-data-skills/assignments/week05.html):
 
