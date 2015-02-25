@@ -22,5 +22,7 @@ Then, we narrowed down our file to 6 columns, and then used the concatenate form
 
 We took our final zip codes by pasting special/values to create a new column. Then we added an id column in column, starting with 1 and dragging down.
 
+Then we uploaded our file to the Census using the [address batch option](http://geocoding.geo.census.gov/geocoder/?form).
+
 ## Next Week
 We're going to work on a pitch for a data-driven story. 
