@@ -18,7 +18,7 @@ We took a look at the [NYC mental health facilities](http://adrieleparker.cartod
 We want the [address batch option](http://geocoding.geo.census.gov/geocoder/locations/addressbatch;jsessionid=Lx20JnsPdcJNmSFj9phdgGJVHBRqDsHyvf9NG58wXtQdctflS3jc!1923965998?form) on the Census. They want 5 columns. So we're going to whittle down our Excel file to get that. First, we sorted by zipcode, and then got rid of the messy data at the bottom.
 
 Next, we played with this formula in the last column of our spreadsheet: =CONCATENATE(A1,"boo",B1)
-Then, we narrowed down our file to 6 columns, and then used the concatenate formula and a boolean formula to combine the zipcode columns.
+Then, we narrowed down our file to 6 columns, and then used the concatenate formula and a boolean formula to combine the zipcode columns. Finally, we used this formula: =IF(H2,E2,G2) to get our final zipcode column.
 
 ## Next Week
 We're going to work on a pitch for a data-driven story. 
