@@ -11,5 +11,14 @@ _Mapping Population_
 
 Taking a look at the [Irish ancestry map](http://seanfrancisdevlin.cartodb.com/viz/7bd90550-bc4e-11e4-9e68-0e853d047bba/public_map), we can see that it could be normalized to the population so that we're not just looking at overall population trends. Looking at this [black population map](https://camo.githubusercontent.com/1d19e2762f69e799fda1d20e903c45d26836973c/687474703a2f2f737461746963312e73717561726573706163652e636f6d2f7374617469632f3533383132393533653462303263613861393334656562662f742f3534323832393239653462306532643430646463333866662f313431313931383132323334302f3f666f726d61743d37353077), we see a clear trend since it is measured by percentage of the total population. It's also broken down by county, which gives us a clearer picture. One example of using counties vs. states is an [electoral map](http://www-personal.umich.edu/~mejn/election/2008/). You can see a different trend this way, or by using a gradient to show who won by a majority.
 
+_Geocoding_
+
+We took a look at the [NYC mental health facilities](http://adrieleparker.cartodb.com/tables/ny_facilities/public) map and decided to geocode it.
+
+We need lat/long coordinates for each address that we map.
+https://github.com/amandabee/CUNY-SOJ-data-storytelling/wiki/Tip-Sheet:-Geocoding
+
+We want the [address batch option](http://geocoding.geo.census.gov/geocoder/locations/addressbatch;jsessionid=Lx20JnsPdcJNmSFj9phdgGJVHBRqDsHyvf9NG58wXtQdctflS3jc!1923965998?form) on the Census. They want 5 columns. So we're going to whittle down our Excel file to get that. First, we sorted by zipcode, and then got rid of the messy data at the bottom.
+
 ## Next Week
 We're going to work on a pitch for a data-driven story. 
