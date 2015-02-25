@@ -13,10 +13,7 @@ Taking a look at the [Irish ancestry map](http://seanfrancisdevlin.cartodb.com/v
 
 _Geocoding_
 
-We took a look at the [NYC mental health facilities](http://adrieleparker.cartodb.com/tables/ny_facilities/public) map and decided to geocode it.
-
-We need lat/long coordinates for each address that we map.
-https://github.com/amandabee/CUNY-SOJ-data-storytelling/wiki/Tip-Sheet:-Geocoding
+We took a look at the [NYC mental health facilities](http://adrieleparker.cartodb.com/tables/ny_facilities/public) map and decided to geocode it. We need lat/long coordinates for each address that we map. [Here are the tips for doing geocoding](https://github.com/amandabee/CUNY-SOJ-data-storytelling/wiki/Tip-Sheet:-Geocoding).
 
 We want the [address batch option](http://geocoding.geo.census.gov/geocoder/locations/addressbatch;jsessionid=Lx20JnsPdcJNmSFj9phdgGJVHBRqDsHyvf9NG58wXtQdctflS3jc!1923965998?form) on the Census. They want 5 columns. So we're going to whittle down our Excel file to get that. First, we sorted by zipcode, and then got rid of the messy data at the bottom.
 
