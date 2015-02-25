@@ -25,4 +25,12 @@ We took our final zip codes by pasting special/values to create a new column. Th
 Then we uploaded our file to the Census using the [address batch option](http://geocoding.geo.census.gov/geocoder/?form).
 
 ## Next Week
-We're going to work on a pitch for a data-driven story. 
+Our next big assignment is that we're going to work on a pitch for a data-driven story. Here's the [full homework assignment](http://amandabee.github.io/CUNY-data-skills/assignments/week05.html):
+
+PITCH: In contrast to your community profile, your data driven story should be current and newsworthy and you only need 2-3 data sources. Work with a partner, post your pitch as a Gist and add the URL to the class assignments page.
+Community Profile Data
+
+COMMUNITY PROFILE: We’re going to start playing with charting tools next week so keep working on getting data (not PDF images of data…) that you’ll use in your profile, and bring at least two tables that are already in spreadsheets to class.
+Maps
+
+MAP: Clean up your map. Add tidy hover windows, give it a title and subtitle with some context and embed it in an HTML Gist. Add the URL to the class assignments page.
