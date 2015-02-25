@@ -24,6 +24,12 @@ We took our final zip codes by pasting special/values to create a new column. Th
 
 Then we uploaded our file to the Census using the [address batch option](http://geocoding.geo.census.gov/geocoder/?form).
 
+_CartoDB Legends_
+
+We took a look at [Pedro's map](http://pedroburgos.cartodb.com/viz/a87f0608-bc40-11e4-8a59-0e853d047bba/public_map) to edit the legend. We want to use these maps to tell a story. We can edit the title and description to give context. For next week, add a title and description to your map.
+
+Make sure you add hover windows, under info windows. You can change the title windows right above the titles. You can also edit this in the HTML under the h4 tags. If you have points, such as addresses, you may want it to look like {city}{state}{zip} IF you want city names, you may need to add a layer of a second map on top.
+
 ## Next Week
 Our next big assignment is that we're going to work on a pitch for a data-driven story. Here's the [full homework assignment](http://amandabee.github.io/CUNY-data-skills/assignments/week05.html):
 
