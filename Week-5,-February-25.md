@@ -28,7 +28,7 @@ _CartoDB Legends_
 
 We took a look at [Pedro's map](http://pedroburgos.cartodb.com/viz/a87f0608-bc40-11e4-8a59-0e853d047bba/public_map) to edit the legend. We want to use these maps to tell a story. We can edit the title and description to give context. For next week, add a title and description to your map.
 
-Make sure you add hover windows, under info windows. You can change the title windows right above the titles. You can also edit this in the HTML under the h4 tags. If you have points, such as addresses, you may want it to look like {city}{state}{zip} IF you want city names, you may need to add a layer of a second map on top.
+Make sure you add hover windows, under info windows. You can change the title windows right above the titles. You can also edit this in the HTML under the h4 tags. If you have points, such as addresses, you may want it to look like {city}{state}{zip} IF you want city names, you may need to add a layer of a second map on top. [Here's a good example](http://www.nytimes.com/2015/02/24/upshot/more-new-jobs-are-in-city-centers-while-employment-growth-shrinks-in-the-suburbs.html?ref=topics&abt=0002&abg=0) of what to put in the description.
 
 If you filter your data and go to SQL, you can start to understand the code:
 SELECT * FROM bls_fatalities_2011 WHERE (workplace_fatalities_2011 >= 370 AND workplace_fatalities_2011 <= 433) You can edit this query.
