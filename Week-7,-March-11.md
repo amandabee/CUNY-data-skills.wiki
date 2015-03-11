@@ -1,4 +1,4 @@
-#Troubleshooting ChartBuilder#
+##Troubleshooting ChartBuilder##
 
 (Amanda will look into how to fix rounding up to the nearest whole number for percentages)
 
@@ -7,7 +7,7 @@ You can take the text and drag it to exactly where you want it on the chart (jus
 Chartbuilder does a nice job of giving us small multiples if we want them
 Be sure to send questions ahead of time so Amanda can help troubleshoot in class
 
-#CartoDB Maps#
+##CartoDB Maps##
 
 In our next phase we will start telling stories and incorporate into community profiles or data driven stories
 
@@ -19,7 +19,7 @@ On the share screen you can turn off the search boxes, share this map, full scre
 
 Be sure to look for ways to turn off all the extras 
 
-#Readings#
+##Readings##
 
 Stick to the most important pieces of data you want to show (it doesn’t need to be fancy)
 
@@ -35,7 +35,7 @@ Keep in mind what we are trying to encode in the data
 
 If you find yourself having to explain how to use the graphic it might be too complicated
 
-#**Chartsnthings Blog**#
+##**Chartsnthings Blog**##
 
 http://chartsnthings.tumblr.com/post/36904562002/choosing-the-best-form
 
@@ -49,25 +49,25 @@ http://freegreentea.info/talks/2014/JohnJay/#/4/1
 http://freegreentea.info/talks/2015/Ravitch/#/2
 http://freegreentea.info/talks/2015/Ravitch/#/3/5
 
-#San Francisco Public Press# 
+##San Francisco Public Press##
 - Being able to see the numbers and see them broken out makes sense for the story
 http://freegreentea.info/talks/2015/Ravitch/#/2/6
 
 ![Imgur](http://i.imgur.com/ZM3t48e.png)
  
-#Public Housing in Chicago#
+##Public Housing in Chicago##
 - Example of an easy breakdown to take a look at
 http://freegreentea.info/talks/2015/Ravitch/#/3/5
 
 ![Imgur](http://i.imgur.com/vEKwV5Z.png)
  
-#Residential Investment Chart#
+##Residential Investment Chart##
 - Upshot charts are nice and clean
 http://freegreentea.info/talks/2015/Ravitch/#/3/7
 
 ![Imgur](http://i.imgur.com/f3rFUIg.png)
  
-#HTML#
+##HTML##
 Copy html code from gist to text wrangler (be sure it’s plain text) then save doc as a .html
 
 Right click and open in safari or firefox
@@ -80,7 +80,7 @@ Should start and end with HTML tags
 
 It also has a head tag
 
-#**Fixing broken html**#
+##**Fixing broken html**##
 
 Ex. Christina’s map 
 
@@ -90,7 +90,7 @@ Click on Revisions tab (upper right hand corner)
 
 Revision track can help you see what you changed when you broke the html
 
-#Git#
+##Git##
 
 Make time to go through the following for github tutorials
 
@@ -98,16 +98,16 @@ Make time to go through the following for github tutorials
 2.) https://digitalfellows.commons.gc.cuny.edu/2015/03/10/intro-to-github-part-i/
 3.) https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/
 
-#Bootstrap#
+##Bootstrap##
 
 CSS – Cascading style sheets
 
 CSS handles what you see on the page
 
-#Templates:#
+##Templates:##
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/tree/master/lecture%20notes/bootstrap
 
-#Basic bootstrap HTML:#
+##Basic bootstrap HTML:##
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/basic_bootstrap.html
 
 *Look at raw HTML and copy to text wrangler
@@ -125,7 +125,7 @@ Example:
 *Save as .html then right click doc and open in safari or firefox
 file:///Users/ericasoto/Desktop/untitled%20text%202.html
 
-#Grid:#
+##Grid:##
 
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/grid.html
 
@@ -136,12 +136,12 @@ In any row you can create columns as long as they add up to 12
 	<div class="col-md-4">
 		<ydiv><div class="col-md-8"><ydiv>
 
-#Bootstrap resources:#
+##Bootstrap resources:##
 
 http://getbootstrap.com/css/
 http://getbootstrap.com/components/#jumbotron
 
-#Assignment for next week:#
+##Assignment for next week:##
 
 1.) Read selections from Tufte, Quantitative Display of Information: pages 91-105, 176-190. (available on ereserve, pass isdataviz15).
 
