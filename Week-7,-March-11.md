@@ -125,9 +125,6 @@ https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20no
 *Take lines 30 – 44 and paste into your original html document on line 33 before closing tag <ydiv>
 
 In any row you can create columns as long as they add up to 12
-[<div class="row">		
-	<div class="col-md-4">
-		<ydiv><div class="col-md-8"><ydiv>]
 
 ####Bootstrap resources:####
 http://getbootstrap.com/css/
