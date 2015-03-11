@@ -49,19 +49,19 @@ http://freegreentea.info/talks/2014/JohnJay/#/4/1
 http://freegreentea.info/talks/2015/Ravitch/#/2
 http://freegreentea.info/talks/2015/Ravitch/#/3/5
 
-##San Francisco Public Press##
+###San Francisco Public Press###
 - Being able to see the numbers and see them broken out makes sense for the story
 http://freegreentea.info/talks/2015/Ravitch/#/2/6
 
 ![Imgur](http://i.imgur.com/ZM3t48e.png)
  
-##Public Housing in Chicago##
+###Public Housing in Chicago###
 - Example of an easy breakdown to take a look at
 http://freegreentea.info/talks/2015/Ravitch/#/3/5
 
 ![Imgur](http://i.imgur.com/vEKwV5Z.png)
  
-##Residential Investment Chart##
+###Residential Investment Chart###
 - Upshot charts are nice and clean
 http://freegreentea.info/talks/2015/Ravitch/#/3/7
 
@@ -80,7 +80,7 @@ Should start and end with HTML tags
 
 It also has a head tag
 
-##**Fixing broken html**##
+###**Fixing broken html**###
 
 Ex. Christina’s map 
 
@@ -104,10 +104,10 @@ CSS – Cascading style sheets
 
 CSS handles what you see on the page
 
-##Templates:##
+###Templates:###
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/tree/master/lecture%20notes/bootstrap
 
-##Basic bootstrap HTML:##
+###Basic bootstrap HTML:###
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/basic_bootstrap.html
 
 *Look at raw HTML and copy to text wrangler
@@ -125,7 +125,7 @@ Example:
 *Save as .html then right click doc and open in safari or firefox
 file:///Users/ericasoto/Desktop/untitled%20text%202.html
 
-##Grid:##
+###Grid:###
 
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/grid.html
 
@@ -136,7 +136,7 @@ In any row you can create columns as long as they add up to 12
 	<div class="col-md-4">
 		<ydiv><div class="col-md-8"><ydiv>
 
-##Bootstrap resources:##
+###Bootstrap resources:###
 
 http://getbootstrap.com/css/
 http://getbootstrap.com/components/#jumbotron
