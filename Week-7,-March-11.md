@@ -117,10 +117,10 @@ https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20no
 Example:
 
 *Original
-<link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">
+[<link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">]
 
 *Updated
-<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">
+[<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">]
 
 *Save as .html then right click doc and open in safari or firefox
 file:///Users/ericasoto/Desktop/untitled%20text%202.html
@@ -132,9 +132,10 @@ https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20no
 *Take lines 30 – 44 and paste into your original html document on line 33 before closing tag <ydiv>
 
 In any row you can create columns as long as they add up to 12
-<div class="row">		
+[<div class="row">		
 	<div class="col-md-4">
-		<ydiv><div class="col-md-8"><ydiv>
+		<ydiv><div class="col-md-8"><ydiv>]
+
 ####Bootstrap resources:####
 http://getbootstrap.com/css/
 http://getbootstrap.com/components/#jumbotron
