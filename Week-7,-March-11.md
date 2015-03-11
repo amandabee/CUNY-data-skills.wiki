@@ -125,7 +125,7 @@ Example:
 *Save as .html then right click doc and open in safari or firefox
 file:///Users/ericasoto/Desktop/untitled%20text%202.html
 
-###Grid:###
+####Grid:####
 
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/grid.html
 
@@ -135,8 +135,7 @@ In any row you can create columns as long as they add up to 12
 <div class="row">		
 	<div class="col-md-4">
 		<ydiv><div class="col-md-8"><ydiv>
-
-###Bootstrap resources:###
+####Bootstrap resources:####
 http://getbootstrap.com/css/
 http://getbootstrap.com/components/#jumbotron
 
