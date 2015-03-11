@@ -116,8 +116,6 @@ https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20no
 
 *Save as .html then right click doc and open in safari or firefox
 
-file:///Users/ericasoto/Desktop/untitled%20text%202.html
-
 ####Grid:####
 
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/grid.html
