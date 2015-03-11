@@ -80,7 +80,7 @@ Should start and end with HTML tags
 
 It also has a head tag
 
-###**Fixing broken html**###
+####**Fixing broken html**####
 
 Ex. Christina’s map 
 
@@ -104,10 +104,10 @@ CSS – Cascading style sheets
 
 CSS handles what you see on the page
 
-###Templates:###
+####Templates:####
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/tree/master/lecture%20notes/bootstrap
 
-###Basic bootstrap HTML:###
+####Basic bootstrap HTML:####
 https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20notes/bootstrap/basic_bootstrap.html
 
 *Look at raw HTML and copy to text wrangler
