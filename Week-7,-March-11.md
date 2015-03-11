@@ -114,15 +114,8 @@ https://github.com/amandabee/CUNY-SOJ-data-storytelling/blob/master/lecture%20no
 
 *Add “http:”  in lines 10 and 13 after href= 
 
-Example:
-
-*Original
-[<link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">]
-
-*Updated
-[<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">]
-
 *Save as .html then right click doc and open in safari or firefox
+
 file:///Users/ericasoto/Desktop/untitled%20text%202.html
 
 ####Grid:####
