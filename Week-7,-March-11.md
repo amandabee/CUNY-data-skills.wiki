@@ -137,7 +137,6 @@ In any row you can create columns as long as they add up to 12
 		<ydiv><div class="col-md-8"><ydiv>
 
 ###Bootstrap resources:###
-
 http://getbootstrap.com/css/
 http://getbootstrap.com/components/#jumbotron
 
