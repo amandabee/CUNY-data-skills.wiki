@@ -5,6 +5,7 @@
 You can take the text and drag it to exactly where you want it on the chart (just hover over text to move)
 
 Chartbuilder does a nice job of giving us small multiples if we want them
+
 Be sure to send questions ahead of time so Amanda can help troubleshoot in class
 
 ##CartoDB Maps##
