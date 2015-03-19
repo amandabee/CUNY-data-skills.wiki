@@ -1,5 +1,5 @@
   
-Today’s class are about the readings and working primarily on community driven and data driven profiles.
+Today’s class was about the readings and working primarily on community driven and data driven profiles.
 
 Amanda reminds us that by the end of this class we should have a solid foundation of data skills.
 
