@@ -64,7 +64,7 @@ Tumblr Handles:
 *Deron Dalton: advocacyjourno.tumblr.com; derond.dalton@gmail.com    
 *Emily: emilyalicepoetry.tumblr.com  |  emily.goldblum@journalism.cuny.edu     
 *Pedro Burgos: burgospost.tumblr.com - pedroburgos@gmail.com     
-*Adriele: http://adrieleparker.tumblr.com/ - alp344@nyu.edu     
+*Adriele: http://adrieleparker.tumblr.com/ - adriele.parker@gmail.com  
 *Sean: seanfrancisdevlin.tumblr.com; sean.devlin@journalism.cuny.edu     
 *Aaron: http://aaronsimon.tumblr.com - aaron.simon85@gmail.com     
 *Sihem : sihemfekih.tumblr.com  sihem.fekih@gmail.com     
