@@ -1,3 +1,7 @@
+## Looking for Tip Sheets and Guides?
+
+<https://github.com/amandabee/CUNY-data-storytelling/wiki>
+
 
 ## Note Taking Schedule
 
