@@ -1,4 +1,4 @@
-#Class Notes
+# Class Notes
 
 ## Assignments
 Amanda was envisioning the community profile to follow a similar idea [as they did in this SIPA class](https://sipa.columbia.edu/news-center/article/spotlight-humanitarian-communications). After Hurricane Sandy, they went to the community, found out how they were getting information, learned about their challenges for information access, and looked at ways to intervene.
